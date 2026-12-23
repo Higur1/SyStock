@@ -30,7 +30,7 @@ O sistema controla produtos, lotes com data de validade, fornecedores e entradas
 
 ## Tecnologias
 
-### Backend (`Server/`), minha parte do projeto
+### Backend ([`Server/`](Server/README.pt-BR.md)), minha parte do projeto
 
 | Tecnologia | O que faz aqui |
 |---|---|

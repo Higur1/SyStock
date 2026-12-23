@@ -30,7 +30,7 @@ The system tracks products, batches with expiration dates, suppliers and stock e
 
 ## Tech stack
 
-### Backend (`Server/`), my part of the project
+### Backend ([`Server/`](Server/README.md)), my part of the project
 
 | Technology | What it does here |
 |---|---|
