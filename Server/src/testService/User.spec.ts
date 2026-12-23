@@ -156,7 +156,7 @@ describe("Create user model", () => {
     userData.id = (await UserService.findByEmail(userData)).user?.id;
 
     //alterando o nome
-    userData.name = "novoName";
+    userData.name = `novoName-${Date.now()}`;
 
     const userUpdated = await UserService.update(userData); 
 
@@ -181,7 +181,7 @@ describe("Create user model", () => {
     const nomeAntesAlteracao = userData.name
 
     //alterando o nome
-    userData.name = "novoName";
+    userData.name = `novoName-${Date.now()}`;
 
     await expect(UserService.update(userData)).rejects.toThrow("User not found");
   });
