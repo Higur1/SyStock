@@ -70,4 +70,5 @@ Antes de iniciar, confira o `src/apiBase.js`. Ele guarda o endereço do backend 
 
 Gabriel Akio
 
-Front feito como parte do TCC do SyStock. Backend por Higor Amaral Hungria.
+Front feito como parte do TCC do SyStock.
+[GitHub](https://github.com/akio1g) | [LinkedIn](https://www.linkedin.com/in/gabriel-umebayashi/)
