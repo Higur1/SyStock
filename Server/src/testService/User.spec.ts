@@ -53,9 +53,7 @@ describe("Create user model", () => {
       password: "higor",
       email: userEmail,
     });
-    const createUser = await UserService.create(userData);
-    //tratar isso
-    expect(createUser.error).toBe("Email already used");
+    await expect(UserService.create(userData)).rejects.toThrow("Email already used");
   });
 
   it("Dado um novo usuario X - que não exista - Quando o preUser dele não existe Então é retornado a seguinte mensagem de erro: 'preuser don't exists'", async () => {
@@ -70,9 +68,7 @@ describe("Create user model", () => {
       password: "higor",
       email: "usuarioNovo@gmail.com",
     });
-    const createUser = await UserService.create(userData);
-
-    expect(createUser.error).toBe("preuser don't exists");
+    await expect(UserService.create(userData)).rejects.toThrow("Pre_user not found");
   });
 
   it("Dado um usuário x Quando há um tentativa de excluí-lo Então o status de retorno do método deleteFuncionario(user) deve ser 'true'", async () => {
@@ -100,8 +96,8 @@ describe("Create user model", () => {
 
     //criando objeto usuario
     const userData = new IUser({
-      name: "name",
-      login: "login",
+      name: `name-${Date.now()}`,
+      login: `login-${Date.now()}`,
       password: "higor",
       email: "email@gmail.com",
     });
@@ -126,8 +122,8 @@ describe("Create user model", () => {
   it("Dado um usuário x existente Quando alterado sua senha Então o status do retorno deve ser 'true'", async () => {
     //criando objeto usuario já existente no BD
     const userData = new IUser({
-      name: "name",
-      login: "login",
+      name: `name-${Date.now()}`,
+      login: `login-${Date.now()}`,
       password: "higor",
       email: "novoemail@gmail.com",
     });
@@ -146,8 +142,8 @@ describe("Create user model", () => {
   it("Dado um usuário x existente Quando alterado seu nome  Então a alteração deve ser efetivada no BD", async () => {
     //criando objeto usuario já existente no BD
     const userData = new IUser({
-      name: "name",
-      login: "login",
+      name: `name-${Date.now()}`,
+      login: `login-${Date.now()}`,
       password: "higor",
       email: "novoemail@gmail.com",
     });
@@ -194,8 +190,8 @@ describe("Create user model", () => {
   it("Dado um usuário x existente Quando excluido Então o atributo exludedStatus deve se tornar 'true'", async () => {
     //criando objeto usuario já existente no BD
     const userData = new IUser({
-      name: "name",
-      login: "login",
+      name: `name-${Date.now()}`,
+      login: `login-${Date.now()}`,
       password: "higor",
       email: "novoemail@gmail.com",
     });

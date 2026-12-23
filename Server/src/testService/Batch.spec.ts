@@ -51,7 +51,7 @@ describe("Create batch model", () => {
     };
 
     const productResult = await product.create(mockProduct);
-    product_id = productResult.createResult?.product?.id;
+    product_id = productResult.product?.id;
 
   });
 
@@ -122,6 +122,7 @@ describe("Create batch model", () => {
  
 
   afterAll(async () => {
+    await prisma.batch.deleteMany({where: {product_id: product_id}});
     await prisma.product.delete({where: {id: product_id}});
     await prisma.category.delete({where: {id: category_id}});
   });
