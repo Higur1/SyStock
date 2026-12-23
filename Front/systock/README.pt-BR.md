@@ -68,5 +68,6 @@ Antes de iniciar, confira o `src/apiBase.js`. Ele guarda o endereço do backend 
 
 ## Autoria
 
-Feito pela equipe do SyStock como TCC. Backend por Higor Amaral Hungria.
-[GitHub](https://github.com/Higur1) | [LinkedIn](https://www.linkedin.com/in/higorhungria)
+Gabriel Akio
+
+Front feito como parte do TCC do SyStock. Backend por Higor Amaral Hungria.

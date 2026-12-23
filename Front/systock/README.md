@@ -68,5 +68,6 @@ Before starting, check `src/apiBase.js`. It holds the backend address and needs 
 
 ## Author
 
-Built by the SyStock team as a college final project. Backend by Higor Amaral Hungria.
-[GitHub](https://github.com/Higur1) | [LinkedIn](https://www.linkedin.com/in/higorhungria)
+Gabriel Akio
+
+Frontend built as part of the SyStock college final project. Backend by Higor Amaral Hungria.
