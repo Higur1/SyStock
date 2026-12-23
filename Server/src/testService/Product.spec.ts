@@ -119,7 +119,8 @@ describe("Create Product model", () => {
       data: { category_id:  },
     });*/
     console.log(productFinded)
-    const deleteProduct = await prisma.product.delete({
+    await prisma.batch.deleteMany({ where: { product_id: productFinded?.id } });
+    await prisma.product.delete({
       where: { id: productFinded?.id },
     });
   });
@@ -149,9 +150,7 @@ describe("Create Product model", () => {
 
     const findedUser = await UserService.find(UserData);
     UserData.id = findedUser.user?.id;
-    const createProduct = await ProductService.create(ProductData);
-
-    await expect(createProduct.error.message).toBe("Name already exists");
+    await expect(ProductService.create(ProductData)).rejects.toThrow("Name already exists");
     /*const idParaApagar = (await ProductService.findByName(ProductData)).product?.id
     await prisma.product.delete({where: {id: idParaApagar}});*/
   });
@@ -233,12 +232,11 @@ describe("Create Product model", () => {
 
     const productExcluded = await ProductService.delete(ProductData);
 
-    expect(productExcluded.error.message).toBe(
+    expect(productExcluded.message).toBe(
       "It is not possible to delete a product that has a quantity greater than zero "
     );
     //deletando batch do produto para poder deletar o produto no metodo abaixo (metodo com o nome Should be able to delete a produto')
-    const idParaApagarBatch = (await BatchService.find(batch)).batch?.id;
-    await prisma.batch.delete({ where: { id: idParaApagarBatch } });
+    await prisma.batch.deleteMany({ where: { product_id: ProductData.id, quantity: { gt: 0 } } });
   }),
     it("Should be able to delete a produto", async () => {
       const ProductData: IProduct = {

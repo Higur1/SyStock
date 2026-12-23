@@ -59,7 +59,7 @@ describe("Create supplier model", () => {
       excludedStatus: false,
     };
 
-    supplierData.id = (await SupplierService.findByName(supplierName)).supplier?.id;
+    supplierData.id = (await SupplierService.findByName(supplierData)).supplier?.id;
     await SupplierService.delete(supplierData);
 
     const createBatch = await SupplierService.create(supplierData);
