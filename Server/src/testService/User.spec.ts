@@ -8,6 +8,7 @@ import {prisma} from "../config/prisma"
 describe("Create user model", () => {
   let userEmail;
   let userLogin;
+  const uniqueName = `name-${Date.now()}`;
 
   beforeAll(() => {
     const genarateUniqueEmail = `Mock UserEmail-${String(Date.now())}`;
@@ -88,7 +89,7 @@ describe("Create user model", () => {
 
   it("Dado um usuário x Quando alterado seu email Então a alteração deve ser efetivada no BD", async () => {
     const preUserData: IPreUser = {
-      name: "name",
+      name: uniqueName,
       email: "email@gmail.com",
     };
 
@@ -96,7 +97,7 @@ describe("Create user model", () => {
 
     //criando objeto usuario
     const userData = new IUser({
-      name: `name-${Date.now()}`,
+      name: uniqueName,
       login: `login-${Date.now()}`,
       password: "higor",
       email: "email@gmail.com",
@@ -122,7 +123,7 @@ describe("Create user model", () => {
   it("Dado um usuário x existente Quando alterado sua senha Então o status do retorno deve ser 'true'", async () => {
     //criando objeto usuario já existente no BD
     const userData = new IUser({
-      name: `name-${Date.now()}`,
+      name: uniqueName,
       login: `login-${Date.now()}`,
       password: "higor",
       email: "novoemail@gmail.com",
@@ -142,7 +143,7 @@ describe("Create user model", () => {
   it("Dado um usuário x existente Quando alterado seu nome  Então a alteração deve ser efetivada no BD", async () => {
     //criando objeto usuario já existente no BD
     const userData = new IUser({
-      name: `name-${Date.now()}`,
+      name: uniqueName,
       login: `login-${Date.now()}`,
       password: "higor",
       email: "novoemail@gmail.com",
@@ -182,15 +183,13 @@ describe("Create user model", () => {
     //alterando o nome
     userData.name = "novoName";
 
-    const userUpdated = await UserService.update(userData); 
-
-    expect(userUpdated).toBe(undefined);
+    await expect(UserService.update(userData)).rejects.toThrow("User not found");
   });
 
   it("Dado um usuário x existente Quando excluido Então o atributo exludedStatus deve se tornar 'true'", async () => {
     //criando objeto usuario já existente no BD
     const userData = new IUser({
-      name: `name-${Date.now()}`,
+      name: uniqueName,
       login: `login-${Date.now()}`,
       password: "higor",
       email: "novoemail@gmail.com",
