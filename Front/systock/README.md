@@ -7,7 +7,7 @@ English | [Português](README.pt-BR.md)
 ![Redux](https://img.shields.io/badge/Redux-4-764ABC?logo=redux&logoColor=white)
 ![React Router](https://img.shields.io/badge/React%20Router-6-CA4245?logo=reactrouter&logoColor=white)
 
-Web interface for the SyStock inventory management system, built as a college final project at FATEC Zona Leste. This frontend was built by the team. The backend, my part of the project, lives in the [Server](../../Server) folder, and the full project overview is in the [main README](../../README.md).
+Web interface for the SyStock inventory management system, built as a college final project at FATEC Zona Leste. The backend lives in the [Server](../../Server) folder, and the full project overview is in the [main README](../../README.md).
 
 ## Screens
 

@@ -7,7 +7,7 @@
 ![Redux](https://img.shields.io/badge/Redux-4-764ABC?logo=redux&logoColor=white)
 ![React Router](https://img.shields.io/badge/React%20Router-6-CA4245?logo=reactrouter&logoColor=white)
 
-Interface web do SyStock, sistema de gerenciamento de estoque feito como TCC na FATEC Zona Leste. Este front foi feito pela equipe. O backend, a minha parte do projeto, fica na pasta [Server](../../Server), e a visão geral do projeto está no [README principal](../../README.pt-BR.md).
+Interface web do SyStock, sistema de gerenciamento de estoque feito como TCC na FATEC Zona Leste. O backend fica na pasta [Server](../../Server), e a visão geral do projeto está no [README principal](../../README.pt-BR.md).
 
 ## Telas
 
