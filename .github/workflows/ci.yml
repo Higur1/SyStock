@@ -37,5 +37,10 @@ jobs:
         env:
           DISABLE_ERD: 'true'
 
+      - name: Seed database
+        run: npx prisma db seed
+        env:
+          DISABLE_ERD: 'true'
+
       - name: Run tests
-        run: npm test
+        run: npm test -- --runInBand
