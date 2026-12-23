@@ -20,9 +20,7 @@ describe("Create preUser model", () => {
             email: "Higor.hungria466@gmail.com"
         };
 
-        const createPreUser = await PreUserService.create(preUserData);
-
-        expect(createPreUser).toHaveProperty("message");
+        await expect(PreUserService.create(preUserData)).rejects.toThrow("Email already used");
      });
      
     it("Should be able to delete a preUser", async () => {
