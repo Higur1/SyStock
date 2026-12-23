@@ -27,7 +27,7 @@ describe("Create supplier model", () => {
 
     const createBatch = await SupplierService.create(supplierData);
 
-    expect(createBatch).toHaveProperty("supplier.id");
+    expect(createBatch).toHaveProperty("id");
   });
 
   it("Dado um fornecedor X Quando criado Então seu atributo excludedStatus deve ser igual a false", async () => {
@@ -48,9 +48,7 @@ describe("Create supplier model", () => {
       excludedStatus: false,
     };
 
-    const createBatch = await SupplierService.create(supplierData);
-
-    expect(createBatch).toHaveProperty("message");
+    await expect(SupplierService.create(supplierData)).rejects.toThrow("already exists");
   });
 
   it("Dado um fornecedor X Quando deletado e é criado outro identico a ele Então resultado deve ser igual ao id do fornecedor", async () => {
@@ -66,7 +64,7 @@ describe("Create supplier model", () => {
 
     const createBatch = await SupplierService.create(supplierData);
 
-    expect(createBatch).toHaveProperty("supplier.id");
+    expect(createBatch).toHaveProperty("id");
   })
 
   afterAll(async () => {
