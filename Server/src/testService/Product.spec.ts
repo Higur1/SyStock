@@ -87,13 +87,7 @@ describe("Create Product model", () => {
 
     const findedUser = await UserService.find(UserData);
     UserData.id = findedUser.user?.id;
-    const createProduct = await ProductService.create(ProductData);
-    console.log(createProduct)
-    await expect(createProduct.).rejects.toThrow("Category doesn't found");
-    const batchFinded = await prisma.batch.findFirst({
-      where: { product_id: createProduct.product?.id },
-    });
-    await expect(batchFinded).toBe(null);
+    await expect(ProductService.create(ProductData)).rejects.toThrow("Category doesn't found");
   });
 
   it("Dado um produto X Quando criado no BD Então a quantidade em estoque deve ser 0 e o excludedStatus 'false'", async () => {
