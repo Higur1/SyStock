@@ -70,4 +70,4 @@ Before starting, check `src/apiBase.js`. It holds the backend address and needs 
 
 Gabriel Akio
 
-Frontend built as part of the SyStock college final project. Backend by Higor Amaral Hungria.
+Frontend built as part of the SyStock college final project.
