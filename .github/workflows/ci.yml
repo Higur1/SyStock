@@ -32,5 +32,10 @@ jobs:
         env:
           DISABLE_ERD: 'true'
 
+      - name: Create database tables
+        run: npx prisma db push
+        env:
+          DISABLE_ERD: 'true'
+
       - name: Run tests
         run: npm test
