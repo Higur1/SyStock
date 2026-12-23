@@ -1,70 +1,72 @@
-# Getting Started with Create React App
+# SyStock Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+English | [Português](README.pt-BR.md)
 
-## Available Scripts
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![Material UI](https://img.shields.io/badge/Material%20UI-5-007FFF?logo=mui&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-4-764ABC?logo=redux&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-6-CA4245?logo=reactrouter&logoColor=white)
 
-In the project directory, you can run:
+Web interface for the SyStock inventory management system, built as a college final project at FATEC Zona Leste. This frontend was built by the team. The backend, my part of the project, lives in the [Server](../../Server) folder, and the full project overview is in the [main README](../../README.md).
 
-### `npm start`
+## Screens
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Route | Screen |
+| --- | --- |
+| `/login` | Login, with password recovery |
+| `/reset/password/:token` | Password reset from the email link |
+| `/home` | Dashboard with stock alerts |
+| `/products` | Product list, creation, editing and batches |
+| `/categories` | Category management |
+| `/suppliers` | Supplier management |
+| `/sellRegisters` | Sales records |
+| `/history` | Change history |
+| `/settings` | User settings |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Every screen except login and password reset requires authentication. The sidebar is the main navigation.
 
-### `npm test`
+## Tech stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Technology | What it does here |
+| --- | --- |
+| React 18 | Interface, created with Create React App |
+| Material UI 5 | Components, icons and theme |
+| Redux with redux-thunk | Global state |
+| React Router 6 | Screen navigation |
+| styled-components and Emotion | Styling |
+| react-imask, react-input-mask, react-number-format | Input masks for currency, phone and numbers |
+| react-virtuoso and react-virtualized | Long lists without freezing the screen |
 
-### `npm run build`
+## Project structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+  pages/       One folder per screen
+  components/  Shared components, dialogs and tables
+  Service/     Calls to the backend API, one folder per resource
+  classes/     Domain classes used by the screens
+  hooks/       Custom hooks
+  enums/       Shared enumerations
+  utils/       Helper functions
+  Master.js    Routes and authentication guard
+  apiBase.js   Backend address
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## How to run
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The backend needs to be running first. See the [backend README](../../Server/README.md).
 
-### `npm run eject`
+```bash
+cd Front/systock
+npm install
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The app opens at `http://localhost:3000`.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Before starting, check `src/apiBase.js`. It holds the backend address and needs to point to where the API is running, for example `localhost:3333` when both run on the same machine.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Author
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Built by the SyStock team as a college final project. Backend by Higor Amaral Hungria.
+[GitHub](https://github.com/Higur1) | [LinkedIn](https://www.linkedin.com/in/higorhungria)
