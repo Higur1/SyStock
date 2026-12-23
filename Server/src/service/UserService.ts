@@ -91,13 +91,13 @@ export default class UserService {
     try {
       const verifyNameAlreadyExists = await UserModel.findByName(userData);
 
-      if (verifyNameAlreadyExists.exists) {
+      if (verifyNameAlreadyExists.exists && verifyNameAlreadyExists.user?.id != userData.id) {
         throw new Error("Name already exists");
       }
 
       const verifyEmailAlreadyExists = await UserModel.findByEmail(userData);
 
-      if (verifyEmailAlreadyExists.exists) {
+      if (verifyEmailAlreadyExists.exists && verifyEmailAlreadyExists.user?.id != userData.id) {
         throw new Error("User email alredy exists");
       }
 
