@@ -1,1 +1,7 @@
 Server/prisma/dev.db
+node_modules/
+.env
+*.db
+.vs/
+.tap/
+.idea/
