@@ -71,3 +71,4 @@ Before starting, check `src/apiBase.js`. It holds the backend address and needs 
 Gabriel Akio
 
 Frontend built as part of the SyStock college final project.
+[GitHub](https://github.com/akio1g) | [LinkedIn](https://www.linkedin.com/in/gabriel-umebayashi/)
