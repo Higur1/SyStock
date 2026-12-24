@@ -47,6 +47,44 @@ O sistema controla produtos, lotes com data de validade, fornecedores e entradas
 
 React 18 com Material UI, Redux, React Router e styled-components.
 
+## Capturas de tela
+
+![Login](Front/systock/docs/screenshots/login.png)
+
+*Login*
+
+![Painel com avisos de estoque](Front/systock/docs/screenshots/dashboard-resumo.png)
+
+*Painel com avisos de estoque*
+
+![Movimentações no painel](Front/systock/docs/screenshots/dashboard-movimentacoes.png)
+
+*Movimentações no painel*
+
+![Lista de produtos](Front/systock/docs/screenshots/produtos.png)
+
+*Lista de produtos*
+
+![Novo produto](Front/systock/docs/screenshots/novo-produto.png)
+
+*Novo produto*
+
+![Detalhe do produto](Front/systock/docs/screenshots/produto-detalhe.png)
+
+*Detalhe do produto*
+
+![Movimentações de estoque](Front/systock/docs/screenshots/movimentacoes.png)
+
+*Movimentações de estoque*
+
+![Registros de venda](Front/systock/docs/screenshots/vendas.png)
+
+*Registros de venda*
+
+![Relatórios](Front/systock/docs/screenshots/relatorios.png)
+
+*Relatórios*
+
 ## API
 
 O backend expõe 48 rotas, agrupadas por recurso: usuários, login e recuperação de senha, pré-usuários, categorias, fornecedores, produtos, lotes e entradas. A maioria das rotas fica atrás do middleware de autenticação JWT. O login é `POST /auth` e a recuperação de senha começa em `POST /recovery`.
