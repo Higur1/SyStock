@@ -27,6 +27,10 @@ Every screen except login and password reset requires authentication. The sideba
 
 ## Screenshots
 
+![Login](docs/screenshots/Login.png)
+
+*Login*
+
 ![Dashboard with stock alerts](docs/screenshots/Home.png)
 
 *Dashboard with stock alerts*

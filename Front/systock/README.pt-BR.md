@@ -27,6 +27,10 @@ Todas as telas, menos login e redefinição de senha, exigem autenticação. A b
 
 ## Capturas de tela
 
+![Tela de login](docs/screenshots/Login.png)
+
+*Tela de login*
+
 ![Painel com avisos de estoque](docs/screenshots/Home.png)
 
 *Painel com avisos de estoque*
