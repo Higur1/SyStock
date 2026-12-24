@@ -49,41 +49,41 @@ React 18 com Material UI, Redux, React Router e styled-components.
 
 ## Capturas de tela
 
-![Login](Front/systock/docs/screenshots/login.png)
-
-*Login*
-
-![Painel com avisos de estoque](Front/systock/docs/screenshots/dashboard-resumo.png)
+![Painel com avisos de estoque](Front/systock/docs/screenshots/Home.png)
 
 *Painel com avisos de estoque*
 
-![Movimentações no painel](Front/systock/docs/screenshots/dashboard-movimentacoes.png)
-
-*Movimentações no painel*
-
-![Lista de produtos](Front/systock/docs/screenshots/produtos.png)
+![Lista de produtos](Front/systock/docs/screenshots/List%20Product.png)
 
 *Lista de produtos*
 
-![Novo produto](Front/systock/docs/screenshots/novo-produto.png)
+![Novo produto](Front/systock/docs/screenshots/Create%20Product.png)
 
 *Novo produto*
 
-![Detalhe do produto](Front/systock/docs/screenshots/produto-detalhe.png)
+![Categorias](Front/systock/docs/screenshots/List%20Categories.png)
 
-*Detalhe do produto*
+*Categorias*
 
-![Movimentações de estoque](Front/systock/docs/screenshots/movimentacoes.png)
+![Fornecedores](Front/systock/docs/screenshots/List%20Suppliers.png)
 
-*Movimentações de estoque*
+*Fornecedores*
 
-![Registros de venda](Front/systock/docs/screenshots/vendas.png)
+![Usuários](Front/systock/docs/screenshots/List%20Users.png)
 
-*Registros de venda*
+*Usuários*
 
-![Relatórios](Front/systock/docs/screenshots/relatorios.png)
+![Novo usuário](Front/systock/docs/screenshots/New%20User.png)
 
-*Relatórios*
+*Novo usuário*
+
+![Editar usuário](Front/systock/docs/screenshots/Edit%20User.png)
+
+*Editar usuário*
+
+![Novo lote](Front/systock/docs/screenshots/New%20batch.png)
+
+*Novo lote*
 
 ## API
 
