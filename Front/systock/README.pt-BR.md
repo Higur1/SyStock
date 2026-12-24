@@ -27,41 +27,45 @@ Todas as telas, menos login e redefinição de senha, exigem autenticação. A b
 
 ## Capturas de tela
 
-![Login](docs/screenshots/login.png)
+![Tela de login](docs/screenshots/Login.png)
 
-*Login*
+*Tela de login*
 
-![Painel com avisos de estoque](docs/screenshots/dashboard-resumo.png)
+![Painel com avisos de estoque](docs/screenshots/Home.png)
 
 *Painel com avisos de estoque*
 
-![Movimentações no painel](docs/screenshots/dashboard-movimentacoes.png)
-
-*Movimentações no painel*
-
-![Lista de produtos](docs/screenshots/produtos.png)
+![Lista de produtos](docs/screenshots/List%20Product.png)
 
 *Lista de produtos*
 
-![Novo produto](docs/screenshots/novo-produto.png)
+![Novo produto](docs/screenshots/Create%20Product.png)
 
 *Novo produto*
 
-![Detalhe do produto](docs/screenshots/produto-detalhe.png)
+![Categorias](docs/screenshots/List%20Categories.png)
 
-*Detalhe do produto*
+*Categorias*
 
-![Movimentações de estoque](docs/screenshots/movimentacoes.png)
+![Fornecedores](docs/screenshots/List%20Suppliers.png)
 
-*Movimentações de estoque*
+*Fornecedores*
 
-![Registros de venda](docs/screenshots/vendas.png)
+![Usuários](docs/screenshots/List%20Users.png)
 
-*Registros de venda*
+*Usuários*
 
-![Relatórios](docs/screenshots/relatorios.png)
+![Novo usuário](docs/screenshots/New%20User.png)
 
-*Relatórios*
+*Novo usuário*
+
+![Editar usuário](docs/screenshots/Edit%20User.png)
+
+*Editar usuário*
+
+![Novo lote](docs/screenshots/New%20batch.png)
+
+*Novo lote*
 
 ## Tecnologias
 

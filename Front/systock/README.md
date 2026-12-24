@@ -27,41 +27,45 @@ Every screen except login and password reset requires authentication. The sideba
 
 ## Screenshots
 
-![Login](docs/screenshots/login.png)
+![Login](docs/screenshots/Login.png)
 
 *Login*
 
-![Dashboard with stock alerts](docs/screenshots/dashboard-resumo.png)
+![Dashboard with stock alerts](docs/screenshots/Home.png)
 
 *Dashboard with stock alerts*
 
-![Dashboard movements](docs/screenshots/dashboard-movimentacoes.png)
-
-*Dashboard movements*
-
-![Product list](docs/screenshots/produtos.png)
+![Product list](docs/screenshots/List%20Product.png)
 
 *Product list*
 
-![New product](docs/screenshots/novo-produto.png)
+![New product](docs/screenshots/Create%20Product.png)
 
 *New product*
 
-![Product detail](docs/screenshots/produto-detalhe.png)
+![Categories](docs/screenshots/List%20Categories.png)
 
-*Product detail*
+*Categories*
 
-![Stock movements](docs/screenshots/movimentacoes.png)
+![Suppliers](docs/screenshots/List%20Suppliers.png)
 
-*Stock movements*
+*Suppliers*
 
-![Sales records](docs/screenshots/vendas.png)
+![Users](docs/screenshots/List%20Users.png)
 
-*Sales records*
+*Users*
 
-![Reports](docs/screenshots/relatorios.png)
+![New user](docs/screenshots/New%20User.png)
 
-*Reports*
+*New user*
+
+![Edit user](docs/screenshots/Edit%20User.png)
+
+*Edit user*
+
+![New batch](docs/screenshots/New%20batch.png)
+
+*New batch*
 
 ## Tech stack
 
