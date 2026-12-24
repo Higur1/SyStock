@@ -2,6 +2,7 @@
 
 [English](README.md) | Português
 
+[![CI](https://github.com/Higur1/SyStock/actions/workflows/ci.yml/badge.svg)](https://github.com/Higur1/SyStock/actions/workflows/ci.yml)
 ![Node.js](https://img.shields.io/badge/Node.js-20-339933?logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-4.9-3178C6?logo=typescript&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-4-000000?logo=fastify&logoColor=white)
@@ -29,7 +30,7 @@ O sistema controla produtos, lotes com data de validade, fornecedores e entradas
 
 ## Tecnologias
 
-### Backend (`Server/`), minha parte do projeto
+### Backend ([`Server/`](Server/README.pt-BR.md)), minha parte do projeto
 
 | Tecnologia | O que faz aqui |
 |---|---|
@@ -45,6 +46,44 @@ O sistema controla produtos, lotes com data de validade, fornecedores e entradas
 ### Frontend (`Front/systock/`), feito pela equipe
 
 React 18 com Material UI, Redux, React Router e styled-components.
+
+## Capturas de tela
+
+![Login](Front/systock/docs/screenshots/login.png)
+
+*Login*
+
+![Painel com avisos de estoque](Front/systock/docs/screenshots/dashboard-resumo.png)
+
+*Painel com avisos de estoque*
+
+![Movimentações no painel](Front/systock/docs/screenshots/dashboard-movimentacoes.png)
+
+*Movimentações no painel*
+
+![Lista de produtos](Front/systock/docs/screenshots/produtos.png)
+
+*Lista de produtos*
+
+![Novo produto](Front/systock/docs/screenshots/novo-produto.png)
+
+*Novo produto*
+
+![Detalhe do produto](Front/systock/docs/screenshots/produto-detalhe.png)
+
+*Detalhe do produto*
+
+![Movimentações de estoque](Front/systock/docs/screenshots/movimentacoes.png)
+
+*Movimentações de estoque*
+
+![Registros de venda](Front/systock/docs/screenshots/vendas.png)
+
+*Registros de venda*
+
+![Relatórios](Front/systock/docs/screenshots/relatorios.png)
+
+*Relatórios*
 
 ## API
 

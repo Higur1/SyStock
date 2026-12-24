@@ -2,6 +2,7 @@
 
 English | [Português](README.pt-BR.md)
 
+[![CI](https://github.com/Higur1/SyStock/actions/workflows/ci.yml/badge.svg)](https://github.com/Higur1/SyStock/actions/workflows/ci.yml)
 ![Node.js](https://img.shields.io/badge/Node.js-20-339933?logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-4.9-3178C6?logo=typescript&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-4-000000?logo=fastify&logoColor=white)
@@ -29,7 +30,7 @@ The system tracks products, batches with expiration dates, suppliers and stock e
 
 ## Tech stack
 
-### Backend (`Server/`), my part of the project
+### Backend ([`Server/`](Server/README.md)), my part of the project
 
 | Technology | What it does here |
 |---|---|
@@ -45,6 +46,44 @@ The system tracks products, batches with expiration dates, suppliers and stock e
 ### Frontend (`Front/systock/`), built by the team
 
 React 18 with Material UI, Redux, React Router and styled-components.
+
+## Screenshots
+
+![Login](Front/systock/docs/screenshots/login.png)
+
+*Login*
+
+![Dashboard with stock alerts](Front/systock/docs/screenshots/dashboard-resumo.png)
+
+*Dashboard with stock alerts*
+
+![Dashboard movements](Front/systock/docs/screenshots/dashboard-movimentacoes.png)
+
+*Dashboard movements*
+
+![Product list](Front/systock/docs/screenshots/produtos.png)
+
+*Product list*
+
+![New product](Front/systock/docs/screenshots/novo-produto.png)
+
+*New product*
+
+![Product detail](Front/systock/docs/screenshots/produto-detalhe.png)
+
+*Product detail*
+
+![Stock movements](Front/systock/docs/screenshots/movimentacoes.png)
+
+*Stock movements*
+
+![Sales records](Front/systock/docs/screenshots/vendas.png)
+
+*Sales records*
+
+![Reports](Front/systock/docs/screenshots/relatorios.png)
+
+*Reports*
 
 ## API
 

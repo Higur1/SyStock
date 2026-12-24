@@ -1,70 +1,112 @@
-# Getting Started with Create React App
+# SyStock Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+English | [Português](README.pt-BR.md)
 
-## Available Scripts
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![Material UI](https://img.shields.io/badge/Material%20UI-5-007FFF?logo=mui&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-4-764ABC?logo=redux&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-6-CA4245?logo=reactrouter&logoColor=white)
 
-In the project directory, you can run:
+Web interface for the SyStock inventory management system, built as a college final project at FATEC Zona Leste. The backend lives in the [Server](../../Server) folder, and the full project overview is in the [main README](../../README.md).
 
-### `npm start`
+## Screens
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Route | Screen |
+| --- | --- |
+| `/login` | Login, with password recovery |
+| `/reset/password/:token` | Password reset from the email link |
+| `/home` | Dashboard with stock alerts |
+| `/products` | Product list, creation, editing and batches |
+| `/categories` | Category management |
+| `/suppliers` | Supplier management |
+| `/sellRegisters` | Sales records |
+| `/history` | Change history |
+| `/settings` | User settings |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Every screen except login and password reset requires authentication. The sidebar is the main navigation.
 
-### `npm test`
+## Screenshots
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+![Login](docs/screenshots/login.png)
 
-### `npm run build`
+*Login*
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+![Dashboard with stock alerts](docs/screenshots/dashboard-resumo.png)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+*Dashboard with stock alerts*
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+![Dashboard movements](docs/screenshots/dashboard-movimentacoes.png)
 
-### `npm run eject`
+*Dashboard movements*
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+![Product list](docs/screenshots/produtos.png)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+*Product list*
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+![New product](docs/screenshots/novo-produto.png)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+*New product*
 
-## Learn More
+![Product detail](docs/screenshots/produto-detalhe.png)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+*Product detail*
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+![Stock movements](docs/screenshots/movimentacoes.png)
 
-### Code Splitting
+*Stock movements*
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+![Sales records](docs/screenshots/vendas.png)
 
-### Analyzing the Bundle Size
+*Sales records*
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+![Reports](docs/screenshots/relatorios.png)
 
-### Making a Progressive Web App
+*Reports*
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Tech stack
 
-### Advanced Configuration
+| Technology | What it does here |
+| --- | --- |
+| React 18 | Interface, created with Create React App |
+| Material UI 5 | Components, icons and theme |
+| Redux with redux-thunk | Global state |
+| React Router 6 | Screen navigation |
+| styled-components and Emotion | Styling |
+| react-imask, react-input-mask, react-number-format | Input masks for currency, phone and numbers |
+| react-virtuoso and react-virtualized | Long lists without freezing the screen |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Project structure
 
-### Deployment
+```
+src/
+  pages/       One folder per screen
+  components/  Shared components, dialogs and tables
+  Service/     Calls to the backend API, one folder per resource
+  classes/     Domain classes used by the screens
+  hooks/       Custom hooks
+  enums/       Shared enumerations
+  utils/       Helper functions
+  Master.js    Routes and authentication guard
+  apiBase.js   Backend address
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## How to run
 
-### `npm run build` fails to minify
+The backend needs to be running first. See the [backend README](../../Server/README.md).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+cd Front/systock
+npm install
+npm start
+```
+
+The app opens at `http://localhost:3000`.
+
+Before starting, check `src/apiBase.js`. It holds the backend address and needs to point to where the API is running, for example `localhost:3333` when both run on the same machine.
+
+## Author
+
+Gabriel Akio
+
+Frontend built as part of the SyStock college final project.
+[GitHub](https://github.com/akio1g) | [LinkedIn](https://www.linkedin.com/in/gabriel-umebayashi/)
