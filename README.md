@@ -49,6 +49,10 @@ React 18 with Material UI, Redux, React Router and styled-components.
 
 ## Screenshots
 
+![Login](Front/systock/docs/screenshots/Login.png)
+
+*Login*
+
 ![Dashboard with stock alerts](Front/systock/docs/screenshots/Home.png)
 
 *Dashboard with stock alerts*
