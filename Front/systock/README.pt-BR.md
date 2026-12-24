@@ -25,6 +25,44 @@ Interface web do SyStock, sistema de gerenciamento de estoque feito como TCC na 
 
 Todas as telas, menos login e redefinição de senha, exigem autenticação. A barra lateral é a navegação principal.
 
+## Capturas de tela
+
+![Login](docs/screenshots/login.png)
+
+*Login*
+
+![Painel com avisos de estoque](docs/screenshots/dashboard-resumo.png)
+
+*Painel com avisos de estoque*
+
+![Movimentações no painel](docs/screenshots/dashboard-movimentacoes.png)
+
+*Movimentações no painel*
+
+![Lista de produtos](docs/screenshots/produtos.png)
+
+*Lista de produtos*
+
+![Novo produto](docs/screenshots/novo-produto.png)
+
+*Novo produto*
+
+![Detalhe do produto](docs/screenshots/produto-detalhe.png)
+
+*Detalhe do produto*
+
+![Movimentações de estoque](docs/screenshots/movimentacoes.png)
+
+*Movimentações de estoque*
+
+![Registros de venda](docs/screenshots/vendas.png)
+
+*Registros de venda*
+
+![Relatórios](docs/screenshots/relatorios.png)
+
+*Relatórios*
+
 ## Tecnologias
 
 | Tecnologia | Para que serve aqui |

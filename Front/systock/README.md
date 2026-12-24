@@ -25,6 +25,44 @@ Web interface for the SyStock inventory management system, built as a college fi
 
 Every screen except login and password reset requires authentication. The sidebar is the main navigation.
 
+## Screenshots
+
+![Login](docs/screenshots/login.png)
+
+*Login*
+
+![Dashboard with stock alerts](docs/screenshots/dashboard-resumo.png)
+
+*Dashboard with stock alerts*
+
+![Dashboard movements](docs/screenshots/dashboard-movimentacoes.png)
+
+*Dashboard movements*
+
+![Product list](docs/screenshots/produtos.png)
+
+*Product list*
+
+![New product](docs/screenshots/novo-produto.png)
+
+*New product*
+
+![Product detail](docs/screenshots/produto-detalhe.png)
+
+*Product detail*
+
+![Stock movements](docs/screenshots/movimentacoes.png)
+
+*Stock movements*
+
+![Sales records](docs/screenshots/vendas.png)
+
+*Sales records*
+
+![Reports](docs/screenshots/relatorios.png)
+
+*Reports*
+
 ## Tech stack
 
 | Technology | What it does here |

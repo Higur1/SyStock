@@ -47,6 +47,44 @@ The system tracks products, batches with expiration dates, suppliers and stock e
 
 React 18 with Material UI, Redux, React Router and styled-components.
 
+## Screenshots
+
+![Login](Front/systock/docs/screenshots/login.png)
+
+*Login*
+
+![Dashboard with stock alerts](Front/systock/docs/screenshots/dashboard-resumo.png)
+
+*Dashboard with stock alerts*
+
+![Dashboard movements](Front/systock/docs/screenshots/dashboard-movimentacoes.png)
+
+*Dashboard movements*
+
+![Product list](Front/systock/docs/screenshots/produtos.png)
+
+*Product list*
+
+![New product](Front/systock/docs/screenshots/novo-produto.png)
+
+*New product*
+
+![Product detail](Front/systock/docs/screenshots/produto-detalhe.png)
+
+*Product detail*
+
+![Stock movements](Front/systock/docs/screenshots/movimentacoes.png)
+
+*Stock movements*
+
+![Sales records](Front/systock/docs/screenshots/vendas.png)
+
+*Sales records*
+
+![Reports](Front/systock/docs/screenshots/relatorios.png)
+
+*Reports*
+
 ## API
 
 The backend exposes 48 routes, grouped by resource: users, login and password recovery, pre-users, categories, suppliers, products, batches and fills. Most routes sit behind the JWT auth middleware. Login is `POST /auth` and password recovery starts at `POST /recovery`.
