@@ -49,41 +49,41 @@ React 18 with Material UI, Redux, React Router and styled-components.
 
 ## Screenshots
 
-![Login](Front/systock/docs/screenshots/login.png)
-
-*Login*
-
-![Dashboard with stock alerts](Front/systock/docs/screenshots/dashboard-resumo.png)
+![Dashboard with stock alerts](Front/systock/docs/screenshots/Home.png)
 
 *Dashboard with stock alerts*
 
-![Dashboard movements](Front/systock/docs/screenshots/dashboard-movimentacoes.png)
-
-*Dashboard movements*
-
-![Product list](Front/systock/docs/screenshots/produtos.png)
+![Product list](Front/systock/docs/screenshots/List%20Product.png)
 
 *Product list*
 
-![New product](Front/systock/docs/screenshots/novo-produto.png)
+![New product](Front/systock/docs/screenshots/Create%20Product.png)
 
 *New product*
 
-![Product detail](Front/systock/docs/screenshots/produto-detalhe.png)
+![Categories](Front/systock/docs/screenshots/List%20Categories.png)
 
-*Product detail*
+*Categories*
 
-![Stock movements](Front/systock/docs/screenshots/movimentacoes.png)
+![Suppliers](Front/systock/docs/screenshots/List%20Suppliers.png)
 
-*Stock movements*
+*Suppliers*
 
-![Sales records](Front/systock/docs/screenshots/vendas.png)
+![Users](Front/systock/docs/screenshots/List%20Users.png)
 
-*Sales records*
+*Users*
 
-![Reports](Front/systock/docs/screenshots/relatorios.png)
+![New user](Front/systock/docs/screenshots/New%20User.png)
 
-*Reports*
+*New user*
+
+![Edit user](Front/systock/docs/screenshots/Edit%20User.png)
+
+*Edit user*
+
+![New batch](Front/systock/docs/screenshots/New%20batch.png)
+
+*New batch*
 
 ## API
 
