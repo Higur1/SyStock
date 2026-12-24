@@ -12,7 +12,9 @@
 ![Jest](https://img.shields.io/badge/Tests-Jest-C21325?logo=jest&logoColor=white)
 ![JWT](https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens&logoColor=white)
 
-Sistema web de gerenciamento de estoque feito como TCC do curso de Análise e Desenvolvimento de Sistemas da FATEC Zona Leste. Foi desenvolvido em equipe: eu fiz o backend e o frontend em React foi feito pelos colegas de equipe.
+Sistema web de gerenciamento de estoque feito como TCC do curso de Análise e Desenvolvimento de Sistemas da FATEC Zona Leste. Foi desenvolvido em equipe: eu fiz o backend, o frontend em React foi feito pelo Gabriel Akio Umebayashi e a documentação do projeto foi feita pelo Breno Marcondes Zacharias.
+
+O sistema foi pensado para uma microempresa de materiais de construção em São Paulo que controlava o estoque de forma manual, com planilhas. Isso gerava divergência entre o estoque físico e o registrado, falta de produto, excesso com capital parado e perdas por vencimento ou avaria. Os requisitos vieram de entrevistas com o comerciante, que pediu controle simples e intuitivo, alertas de estoque baixo e vencimento, histórico de vendas e movimentações e uma visão rápida do dia.
 
 O sistema controla produtos, lotes com data de validade, fornecedores e entradas de mercadoria, e avisa sobre itens vencidos, próximos do vencimento, com estoque zerado ou abaixo da quantidade mínima configurada.
 
@@ -46,6 +48,14 @@ O sistema controla produtos, lotes com data de validade, fornecedores e entradas
 ### Frontend (`Front/systock/`), feito pela equipe
 
 React 18 com Material UI, Redux, React Router e styled-components.
+
+## Como o projeto foi construído
+
+Os requisitos vieram de entrevistas com o comerciante, registradas nos apêndices do TCC. Antes de codar, a equipe comparou sistemas de estoque existentes, eGestor, Omie e Zoho Inventory, desenhou protótipos de baixa fidelidade de praticamente todas as telas e modelou o sistema com casos de uso, diagrama de classes, diagrama entidade relacionamento e diagramas de sequência dos fluxos principais, como cadastrar, listar, editar e excluir produto e registrar venda.
+
+A documentação completa, feita pelo Breno Marcondes Zacharias, tem 205 páginas: fundamentação teórica sobre microempresa e gestão de estoque, requisitos, modelagem, desenvolvimento, resultados, considerações finais e manual do usuário ilustrado. Ela também registra o que ficou de fora, como a entrada do número da nota fiscal, que dependia de como a loja organiza o fluxo interno, e os trabalhos futuros, como relatórios mais analíticos e gestão de notas fiscais.
+
+O documento completo do TCC está disponível [aqui](https://docs.google.com/document/d/1-jO_jFqEuaSaPzOIm_MSyZy_P6VlBw_u1GIjR6XIqag/edit?tab=t.0).
 
 ## Capturas de tela
 
@@ -155,6 +165,12 @@ Server/src
 ```
 
 As requisições passam pelas rotas, controllers, services e models. As regras de negócio ficam na camada de service e os models são a única parte que fala com o Prisma.
+
+## Equipe
+
+- **Higor Amaral Hungria**: backend
+- **Gabriel Akio Umebayashi**: frontend
+- **Breno Marcondes Zacharias**: documentação
 
 ## Autor
 

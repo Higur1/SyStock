@@ -12,7 +12,9 @@ English | [Português](README.pt-BR.md)
 ![Jest](https://img.shields.io/badge/Tests-Jest-C21325?logo=jest&logoColor=white)
 ![JWT](https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens&logoColor=white)
 
-Web inventory management system built as the final project (TCC) of the Systems Analysis and Development course at FATEC Zona Leste. It was developed by a team: I built the backend, and the React frontend was built by my teammates.
+Web inventory management system built as the final project (TCC) of the Systems Analysis and Development course at FATEC Zona Leste. It was developed by a team: I built the backend, the React frontend was built by Gabriel Akio Umebayashi, and the project documentation was written by Breno Marcondes Zacharias.
+
+The system was designed for a small building materials store in São Paulo that controlled its stock manually, with spreadsheets. That caused differences between the physical and recorded stock, missing products, excess stock with money tied up in it, and losses from expired or damaged items. The requirements came from interviews with the store owner, who asked for simple and intuitive control, low stock and expiration alerts, sales and movement history, and a quick view of the day.
 
 The system tracks products, batches with expiration dates, suppliers and stock entries, and warns about items that are expired, close to expiring, out of stock or below the configured minimum quantity.
 
@@ -46,6 +48,14 @@ The system tracks products, batches with expiration dates, suppliers and stock e
 ### Frontend (`Front/systock/`), built by the team
 
 React 18 with Material UI, Redux, React Router and styled-components.
+
+## How the project was built
+
+The requirements came from interviews with the store owner, documented in the TCC appendices. Before coding, the team compared existing inventory systems, eGestor, Omie and Zoho Inventory, drew low fidelity prototypes of practically every screen, and modeled the system with use cases, a class diagram, an entity relationship diagram and sequence diagrams for the main flows, such as creating, listing, editing and deleting products and registering a sale.
+
+The full documentation, written by Breno Marcondes Zacharias, has 205 pages: theoretical background on small businesses and stock management, requirements, modeling, development, results, final considerations and an illustrated user manual. It also records what was left out, such as invoice number entry, which depended on how the store organizes its internal flow, and future work, such as more analytical reports and invoice management.
+
+The full TCC document is available [here](https://docs.google.com/document/d/1-jO_jFqEuaSaPzOIm_MSyZy_P6VlBw_u1GIjR6XIqag/edit?tab=t.0).
 
 ## Screenshots
 
@@ -155,6 +165,12 @@ Server/src
 ```
 
 Requests flow from routes to controllers, then services, then models. Business rules live in the service layer, and the models are the only part that talks to Prisma.
+
+## Team
+
+- **Higor Amaral Hungria**: backend
+- **Gabriel Akio Umebayashi**: frontend
+- **Breno Marcondes Zacharias**: documentation
 
 ## Author
 
