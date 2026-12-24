@@ -55,6 +55,8 @@ The requirements came from interviews with the store owner, documented in the TC
 
 The full documentation, written by Breno Marcondes Zacharias, has 205 pages: theoretical background on small businesses and stock management, requirements, modeling, development, results, final considerations and an illustrated user manual. It also records what was left out, such as invoice number entry, which depended on how the store organizes its internal flow, and future work, such as more analytical reports and invoice management.
 
+The full TCC document is available [here](https://docs.google.com/document/d/1-jO_jFqEuaSaPzOIm_MSyZy_P6VlBw_u1GIjR6XIqag/edit?tab=t.0).
+
 ## Screenshots
 
 ![Login](Front/systock/docs/screenshots/Login.png)

@@ -55,6 +55,8 @@ Os requisitos vieram de entrevistas com o comerciante, registradas nos apêndice
 
 A documentação completa, feita pelo Breno Marcondes Zacharias, tem 205 páginas: fundamentação teórica sobre microempresa e gestão de estoque, requisitos, modelagem, desenvolvimento, resultados, considerações finais e manual do usuário ilustrado. Ela também registra o que ficou de fora, como a entrada do número da nota fiscal, que dependia de como a loja organiza o fluxo interno, e os trabalhos futuros, como relatórios mais analíticos e gestão de notas fiscais.
 
+O documento completo do TCC está disponível [aqui](https://docs.google.com/document/d/1-jO_jFqEuaSaPzOIm_MSyZy_P6VlBw_u1GIjR6XIqag/edit?tab=t.0).
+
 ## Capturas de tela
 
 ![Tela de login](Front/systock/docs/screenshots/Login.png)
