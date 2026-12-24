@@ -49,6 +49,12 @@ The system tracks products, batches with expiration dates, suppliers and stock e
 
 React 18 with Material UI, Redux, React Router and styled-components.
 
+## How the project was built
+
+The requirements came from interviews with the store owner, documented in the TCC appendices. Before coding, the team compared existing inventory systems, eGestor, Omie and Zoho Inventory, drew low fidelity prototypes of practically every screen, and modeled the system with use cases, a class diagram, an entity relationship diagram and sequence diagrams for the main flows, such as creating, listing, editing and deleting products and registering a sale.
+
+The full documentation, written by Breno Marcondes Zacharias, has 205 pages: theoretical background on small businesses and stock management, requirements, modeling, development, results, final considerations and an illustrated user manual. It also records what was left out, such as invoice number entry, which depended on how the store organizes its internal flow, and future work, such as more analytical reports and invoice management.
+
 ## Screenshots
 
 ![Login](Front/systock/docs/screenshots/Login.png)

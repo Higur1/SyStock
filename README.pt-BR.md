@@ -49,6 +49,12 @@ O sistema controla produtos, lotes com data de validade, fornecedores e entradas
 
 React 18 com Material UI, Redux, React Router e styled-components.
 
+## Como o projeto foi construído
+
+Os requisitos vieram de entrevistas com o comerciante, registradas nos apêndices do TCC. Antes de codar, a equipe comparou sistemas de estoque existentes, eGestor, Omie e Zoho Inventory, desenhou protótipos de baixa fidelidade de praticamente todas as telas e modelou o sistema com casos de uso, diagrama de classes, diagrama entidade relacionamento e diagramas de sequência dos fluxos principais, como cadastrar, listar, editar e excluir produto e registrar venda.
+
+A documentação completa, feita pelo Breno Marcondes Zacharias, tem 205 páginas: fundamentação teórica sobre microempresa e gestão de estoque, requisitos, modelagem, desenvolvimento, resultados, considerações finais e manual do usuário ilustrado. Ela também registra o que ficou de fora, como a entrada do número da nota fiscal, que dependia de como a loja organiza o fluxo interno, e os trabalhos futuros, como relatórios mais analíticos e gestão de notas fiscais.
+
 ## Capturas de tela
 
 ![Tela de login](Front/systock/docs/screenshots/Login.png)
